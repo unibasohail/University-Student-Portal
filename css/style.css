@@ -1,0 +1,801 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#f5f7fb;
+    color:#222;
+    line-height:1.6;
+}
+
+img{
+    width:100%;
+    display:block;
+}
+
+a{
+    text-decoration:none;
+}
+
+ul{
+    list-style:none;
+}
+
+section{
+    padding:80px 8%;
+}
+
+/* Header */
+
+header{
+    position:sticky;
+    top:0;
+    left:0;
+    width:100%;
+    background:#fff;
+    z-index:1000;
+    box-shadow:0 2px 10px rgba(0,0,0,.08);
+}
+
+.navbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 8%;
+}
+
+.logo{
+    display:flex;
+    align-items:center;
+    gap:10px;
+}
+
+.logo img{
+    width:55px;
+    height:55px;
+    border-radius:50%;
+    object-fit:cover;
+}
+
+.logo h2{
+    color:#2563eb;
+}
+
+.nav-links{
+    display:flex;
+    gap:25px;
+}
+
+.nav-links li a{
+    color:#222;
+    font-weight:600;
+    transition:.3s;
+}
+
+.nav-links li a:hover,
+.nav-links li a.active{
+    color:#2563eb;
+}
+
+.nav-icons{
+    display:flex;
+    align-items:center;
+    gap:20px;
+}
+
+#themeBtn{
+    border:none;
+    background:none;
+    font-size:20px;
+    cursor:pointer;
+}
+
+.menu-btn{
+    display:none;
+    font-size:24px;
+    cursor:pointer;
+}
+
+/* Login */
+
+.login-section{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:50px;
+    align-items:center;
+    min-height:90vh;
+}
+
+.login-image img{
+    border-radius:15px;
+}
+
+.login-box{
+    background:#fff;
+    padding:40px;
+    border-radius:15px;
+    box-shadow:0 5px 20px rgba(0,0,0,.08);
+}
+
+.login-box h1{
+    margin-bottom:10px;
+    color:#2563eb;
+}
+
+.login-box p{
+    margin-bottom:30px;
+}
+
+.input-box{
+    position:relative;
+    margin-bottom:20px;
+}
+
+.input-box i{
+    position:absolute;
+    left:15px;
+    top:50%;
+    transform:translateY(-50%);
+    color:#666;
+}
+
+.input-box input{
+    width:100%;
+    padding:14px 45px;
+    border:1px solid #ccc;
+    border-radius:8px;
+    outline:none;
+}
+
+#togglePassword{
+    position:absolute;
+    right:15px;
+    top:50%;
+    transform:translateY(-50%);
+    cursor:pointer;
+}
+
+.login-btn{
+    width:100%;
+    padding:14px;
+    border:none;
+    background:#2563eb;
+    color:#fff;
+    font-size:17px;
+    border-radius:8px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.login-btn:hover{
+    background:#1d4ed8;
+}
+
+/* Dashboard Cards */
+
+.dashboard-preview h2,
+.dashboard-page h1,
+.profile-page h1,
+.courses-page h1,
+.contact-page h1{
+    text-align:center;
+    margin-bottom:20px;
+}
+
+.cards,
+.dashboard-cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:25px;
+    margin-top:40px;
+}
+
+.card,
+.dashboard-card{
+    background:#fff;
+    padding:30px;
+    text-align:center;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,.08);
+    transition:.3s;
+}
+
+.card:hover,
+.dashboard-card:hover{
+    transform:translateY(-8px);
+}
+
+.card i,
+.dashboard-card i{
+    font-size:40px;
+    color:#2563eb;
+    margin-bottom:15px;
+}
+
+.student-info table,
+.profile-details table{
+    width:100%;
+    border-collapse:collapse;
+    margin-top:30px;
+}
+
+.student-info th,
+.student-info td,
+.profile-details th,
+.profile-details td{
+    border:1px solid #ddd;
+    padding:15px;
+    text-align:left;
+}
+
+.student-info th,
+.profile-details th{
+    background:#2563eb;
+    color:#fff;
+}
+/* Profile */
+
+.profile-page{
+    display:grid;
+    grid-template-columns:320px 1fr;
+    gap:40px;
+    align-items:start;
+}
+
+.profile-card{
+    background:#fff;
+    padding:30px;
+    text-align:center;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,.08);
+}
+
+.profile-card img{
+    width:180px;
+    height:180px;
+    margin:auto;
+    border-radius:50%;
+    object-fit:cover;
+    margin-bottom:20px;
+}
+
+.profile-card h2{
+    color:#2563eb;
+    margin-bottom:10px;
+}
+
+.profile-details{
+    background:#fff;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,.08);
+}
+
+/* Academic Info */
+
+.academic-info h2{
+    text-align:center;
+    margin-bottom:30px;
+}
+
+.info-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:25px;
+}
+
+.info-box{
+    background:#fff;
+    padding:30px;
+    text-align:center;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,.08);
+    transition:.3s;
+}
+
+.info-box:hover{
+    transform:translateY(-8px);
+}
+
+.info-box i{
+    font-size:40px;
+    color:#2563eb;
+    margin-bottom:15px;
+}
+
+/* Courses */
+
+.courses-page{
+    text-align:center;
+}
+
+.course-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:30px;
+    margin-top:40px;
+}
+
+.course-box{
+    background:#fff;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 5px 15px rgba(0,0,0,.08);
+    transition:.3s;
+}
+
+.course-box:hover{
+    transform:translateY(-8px);
+}
+
+.course-box img{
+    height:220px;
+    object-fit:cover;
+}
+
+.course-box h3{
+    margin:20px 0 10px;
+    color:#2563eb;
+}
+
+.course-box p{
+    padding:0 20px 20px;
+}
+
+.course-details{
+    margin-top:40px;
+}
+
+.course-details h2{
+    text-align:center;
+    margin-bottom:30px;
+}
+
+.detail-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:25px;
+}
+
+.detail-box{
+    background:#fff;
+    padding:30px;
+    text-align:center;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,.08);
+}
+
+.detail-box i{
+    font-size:40px;
+    color:#2563eb;
+    margin-bottom:15px;
+}
+
+/* Contact */
+
+.contact-page{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:40px;
+    align-items:center;
+}
+
+.contact-image img{
+    border-radius:15px;
+}
+
+.contact-form{
+    background:#fff;
+    padding:35px;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,.08);
+}
+
+.contact-form form{
+    display:flex;
+    flex-direction:column;
+}
+
+.contact-form input,
+.contact-form textarea{
+    padding:15px;
+    margin-bottom:18px;
+    border:1px solid #ccc;
+    border-radius:8px;
+    outline:none;
+}
+
+.contact-form button{
+    padding:15px;
+    background:#2563eb;
+    color:#fff;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.contact-form button:hover{
+    background:#1d4ed8;
+}
+
+.contact-info h2{
+    text-align:center;
+    margin-bottom:30px;
+}
+
+.contact-boxes{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:25px;
+}
+
+.contact-box{
+    background:#fff;
+    padding:30px;
+    text-align:center;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,.08);
+}
+
+.contact-box i{
+    font-size:38px;
+    color:#2563eb;
+    margin-bottom:15px;
+}
+
+/* Footer */
+
+footer{
+    background:#0f172a;
+    color:#fff;
+    text-align:center;
+    padding:20px;
+    margin-top:50px;
+}
+/* Buttons */
+
+.btn{
+    display:inline-block;
+    padding:12px 25px;
+    background:#2563eb;
+    color:#fff;
+    border-radius:8px;
+    margin-top:20px;
+    transition:.3s;
+}
+
+.btn:hover{
+    background:#1d4ed8;
+}
+
+/* Announcement */
+
+.announcement-box,
+.link-box{
+    background:#fff;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,.08);
+    margin-top:25px;
+}
+
+.link-box{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:20px;
+}
+
+.link-box a{
+    background:#2563eb;
+    color:#fff;
+    padding:10px 20px;
+    border-radius:8px;
+    transition:.3s;
+}
+
+.link-box a:hover{
+    background:#1d4ed8;
+}
+
+/* Scroll Button */
+
+#topBtn{
+    position:fixed;
+    bottom:20px;
+    right:20px;
+    width:45px;
+    height:45px;
+    border:none;
+    border-radius:50%;
+    background:#2563eb;
+    color:#fff;
+    cursor:pointer;
+    display:none;
+    z-index:999;
+}
+
+/* Dark Mode */
+
+body.dark{
+    background:#111827;
+    color:#fff;
+}
+
+body.dark header,
+body.dark .login-box,
+body.dark .card,
+body.dark .dashboard-card,
+body.dark .profile-card,
+body.dark .profile-details,
+body.dark .info-box,
+body.dark .course-box,
+body.dark .detail-box,
+body.dark .contact-form,
+body.dark .contact-box,
+body.dark .announcement-box,
+body.dark .link-box{
+    background:#1f2937;
+    color:#fff;
+}
+
+body.dark input,
+body.dark textarea{
+    background:#374151;
+    color:#fff;
+    border:1px solid #555;
+}
+
+body.dark .nav-links li a{
+    color:#fff;
+}
+
+body.dark .nav-links li a.active,
+body.dark .nav-links li a:hover{
+    color:#60a5fa;
+}
+
+/* Animation */
+
+.card,
+.dashboard-card,
+.course-box,
+.detail-box,
+.info-box,
+.contact-box,
+.profile-card,
+.login-box{
+    animation:fadeUp .8s ease;
+}
+
+@keyframes fadeUp{
+
+    from{
+        opacity:0;
+        transform:translateY(30px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+
+}
+
+/* Responsive */
+
+@media(max-width:991px){
+
+    .login-section,
+    .profile-page,
+    .contact-page{
+        grid-template-columns:1fr;
+    }
+
+    .nav-links{
+        position:absolute;
+        top:85px;
+        left:-100%;
+        width:100%;
+        background:#fff;
+        flex-direction:column;
+        text-align:center;
+        padding:30px 0;
+        transition:.3s;
+    }
+
+    body.dark .nav-links{
+        background:#1f2937;
+    }
+
+    .nav-links.active{
+        left:0;
+    }
+
+    .menu-btn{
+        display:block;
+    }
+
+}
+
+@media(max-width:768px){
+
+    section{
+        padding:60px 5%;
+    }
+
+    .navbar{
+        padding:15px 5%;
+    }
+
+    .logo h2{
+        font-size:22px;
+    }
+
+    .login-box,
+    .profile-details,
+    .contact-form{
+        padding:25px;
+    }
+
+}
+
+@media(max-width:480px){
+
+    .logo img{
+        width:45px;
+        height:45px;
+    }
+
+    .login-box h1,
+    .dashboard-page h1,
+    .courses-page h1,
+    .profile-page h1,
+    .contact-page h1{
+        font-size:28px;
+    }
+
+}
+/* ========= Color Theme ========= */
+
+body{
+    background:linear-gradient(135deg,#eef4ff,#f5f3ff,#ffffff);
+}
+
+.login-section{
+    background:linear-gradient(135deg,#dbeafe,#ede9fe);
+    border-radius:20px;
+    margin:40px 8%;
+    padding:60px;
+}
+
+.dashboard-preview{
+    background:#eef6ff;
+}
+
+.profile-preview{
+    background:#f3e8ff;
+    border-radius:20px;
+}
+
+.courses-preview{
+    background:#eff6ff;
+}
+
+.contact-section{
+    background:#eef2ff;
+    border-radius:20px;
+}
+
+.dashboard-page{
+    background:#eef6ff;
+}
+
+.student-info{
+    background:#f8fbff;
+}
+
+.announcement{
+    background:#f5f3ff;
+}
+
+.quick-links{
+    background:#eef6ff;
+}
+
+.profile-page{
+    background:#eef6ff;
+    border-radius:20px;
+    padding:50px;
+}
+
+.academic-info{
+    background:#f5f3ff;
+}
+
+.courses-page{
+    background:#eef6ff;
+    border-radius:20px;
+}
+
+.course-details{
+    background:#f8fbff;
+}
+
+.contact-page{
+    background:#eef6ff;
+    border-radius:20px;
+    padding:50px;
+}
+
+.contact-info{
+    background:#f5f3ff;
+}
+
+.card,
+.dashboard-card,
+.course-box,
+.detail-box,
+.info-box,
+.contact-box,
+.profile-card,
+.profile-details,
+.login-box,
+.contact-form{
+    border-top:5px solid #2563eb;
+}
+
+.card:nth-child(2),
+.dashboard-card:nth-child(2),
+.info-box:nth-child(2),
+.detail-box:nth-child(2),
+.contact-box:nth-child(2){
+    border-top-color:#7c3aed;
+}
+
+.card:nth-child(3),
+.dashboard-card:nth-child(3),
+.info-box:nth-child(3),
+.detail-box:nth-child(3),
+.contact-box:nth-child(3){
+    border-top-color:#f59e0b;
+}
+
+.card:nth-child(4),
+.dashboard-card:nth-child(4),
+.detail-box:nth-child(4),
+.contact-box:nth-child(4){
+    border-top-color:#10b981;
+}
+
+.login-btn,
+.btn,
+.contact-form button{
+    background:linear-gradient(90deg,#2563eb,#7c3aed);
+}
+
+.login-btn:hover,
+.btn:hover,
+.contact-form button:hover{
+    transform:scale(1.05);
+}
+
+.course-box img,
+.login-image img,
+.contact-image img{
+    transition:.5s;
+}
+
+.course-box:hover img,
+.login-image:hover img,
+.contact-image:hover img{
+    transform:scale(1.08);
+}

@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>University Student Login Portal</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Scroll Top Button -->
+
+    <button id="topBtn">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <!-- Header -->
+
+    <header>
+
+        <nav class="navbar">
+
+            <div class="logo">
+
+                <img src="images/logo.jpg" alt="Logo">
+
+                <h2>UniPortal</h2>
+
+            </div>
+
+            <ul class="nav-links">
+
+                <li><a href="index.html" class="active">Login</a></li>
+
+                <li><a href="dashboard.html">Dashboard</a></li>
+
+                <li><a href="profile.html">Profile</a></li>
+
+                <li><a href="courses.html">Courses</a></li>
+
+                <li><a href="contact.html">Contact</a></li>
+
+            </ul>
+
+            <div class="nav-icons">
+
+                <button id="themeBtn">
+
+                    <i class="fa-solid fa-moon"></i>
+
+                </button>
+
+                <div class="menu-btn">
+
+                    <i class="fa-solid fa-bars"></i>
+
+                </div>
+
+            </div>
+
+        </nav>
+
+    </header>
+
+    <!-- Login Section -->
+
+    <section class="login-section">
+
+        <div class="login-image">
+
+            <img src="images/student.jpg" alt="Student">
+
+        </div>
+
+        <div class="login-box">
+
+            <h1>Student Login</h1>
+
+            <p>Login to access your academic dashboard.</p>
+
+            <form id="loginForm">
+
+                <div class="input-box">
+
+                    <i class="fa-solid fa-user"></i>
+
+                    <input
+                        type="text"
+                        id="username"
+                        placeholder="Enter Username">
+
+                </div>
+
+                <div class="input-box">
+
+                    <i class="fa-solid fa-lock"></i>
+
+                    <input
+                        type="password"
+                        id="password"
+                        placeholder="Enter Password">
+
+                    <span id="togglePassword">
+
+                        <i class="fa-solid fa-eye"></i>
+
+                    </span>
+
+                </div>
+
+                <button type="submit" class="login-btn">
+
+                    Login
+
+                </button>
+
+            </form>
+
+        </div>
+
+    </section>
+
+    <!-- Dashboard Preview -->
+
+    <section class="dashboard-preview">
+
+        <h2>Student Dashboard</h2>
+
+        <div class="cards">
+
+            <div class="card">
+
+                <i class="fa-solid fa-user-graduate"></i>
+
+                <h3>Profile</h3>
+
+                <p>View personal information.</p>
+
+            </div>
+
+            <div class="card">
+
+                <i class="fa-solid fa-book-open"></i>
+
+                <h3>Courses</h3>
+
+                <p>Check enrolled subjects.</p>
+
+            </div>
+
+            <div class="card">
+
+                <i class="fa-solid fa-chart-column"></i>
+
+                <h3>Results</h3>
+
+                <p>View academic progress.</p>
+
+            </div>
+
+            <div class="card">
+
+                <i class="fa-solid fa-calendar-days"></i>
+
+                <h3>Attendance</h3>
+
+                <p>Track attendance record.</p>
+
+            </div>
+
+        </div>
+
+    </section>
+        <!-- Profile Preview -->
+
+    <section class="profile-preview">
+
+        <div class="profile-image">
+
+            <img src="images/profile.jpg" alt="Profile">
+
+        </div>
+
+        <div class="profile-content">
+
+            <h2>Student Profile</h2>
+
+            <p>
+                Manage your personal information, university details,
+                and academic records from one place.
+            </p>
+
+            <a href="profile.html" class="btn">View Profile</a>
+
+        </div>
+
+    </section>
+
+    <!-- Courses Preview -->
+
+    <section class="courses-preview">
+
+        <h2>Popular Courses</h2>
+
+        <div class="course-container">
+
+            <div class="course-card">
+
+                <img src="images/course1.jpg" alt="Computer Science">
+
+                <h3>Computer Science</h3>
+
+            </div>
+
+            <div class="course-card">
+
+                <img src="images/course2.jpg" alt="Business">
+
+                <h3>Business</h3>
+
+            </div>
+
+            <div class="course-card">
+
+                <img src="images/course3.jpg" alt="Engineering">
+
+                <h3>Engineering</h3>
+
+            </div>
+
+            <div class="course-card">
+
+                <img src="images/course4.jpg" alt="Medical">
+
+                <h3>Medical</h3>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Contact -->
+
+    <section class="contact-section">
+
+        <div class="contact-image">
+
+            <img src="images/contact.jpg" alt="Contact">
+
+        </div>
+
+        <div class="contact-content">
+
+            <h2>Contact Us</h2>
+
+            <p>Email: info@uniportal.com</p>
+
+            <p>Phone: +92 300 1234567</p>
+
+            <p>Location: Lahore, Pakistan</p>
+
+            <a href="contact.html" class="btn">Contact Page</a>
+
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+
+    <footer>
+
+        <p>
+            © 2026 University Student Login Portal | All Rights Reserved.
+        </p>
+
+    </footer>
+
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>
